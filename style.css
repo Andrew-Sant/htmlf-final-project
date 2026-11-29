@@ -15,6 +15,9 @@
     font-weight: 800;
     margin: 0 0 20px 0;
 }
+.title{
+    color: aqua;
+}
 .about-store{
     position: relative;
     display: flex;
@@ -66,6 +69,12 @@
 .Home-About-section{
     position: relative;
     top: 300px;
+}
+main{
+    background-color: bisque;
+}
+body{
+    background-color: aqua;
 }
 /* media screens */
 @media screen and (min-width: 600px) {
